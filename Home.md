@@ -6,7 +6,7 @@ The goal of this project is teaching myself AWS and prepare for the AWS Certifie
 ## Changes from Original Code
 ***
 Here are some of the changes I accomplished with the upgrade of artifacts and use of PostgreSQL.
-*  pgAdmin III is not compatible with postgreSQL on AmazonAWS.
+*  pgAdmin III is not compatible with postgreSQL on AmazonAWS. I used RazorSQL
 *  Presigned URL is good for only 7 days.  Changes were made to the FileArchiveService class.
 *  Changed the annotations in the model classes to create a sequence
 *  Change the application properties to include generating Hibernate DDL.   
